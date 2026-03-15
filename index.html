@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zeka Matematik Arenası</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <h1>Zeka Matematik Arenası</h1>
+      <p>Matematik konusunu seç, oyuna gir, 3 soruyu çöz ve canını koru.</p>
+    </header>
+
+    <main class="layout">
+      <section class="card" id="topic-panel">
+        <h2>1) Konu Listesi</h2>
+        <p>Cebir, hesaplamalar, kesirler, geometri, çarpım tablosu, toplama-çıkarma, fonksiyonlar.</p>
+        <div id="topics" class="button-grid"></div>
+      </section>
+
+      <section class="card" id="game-panel">
+        <h2>2) Oyun Seçenekleri</h2>
+        <p id="selected-topic">Önce bir konu seçin.</p>
+        <div id="games" class="button-grid"></div>
+      </section>
+
+      <section class="card" id="quiz-panel">
+        <h2>3) Bölüm Geçiş Soruları</h2>
+        <div class="status-bar">
+          <span id="lives">Can: ❤️❤️❤️</span>
+          <span id="stage">Aşama: -</span>
+          <span id="timer">Süre: -</span>
+          <span id="coins">Jeton: 100</span>
+        </div>
+        <div id="question-box" class="question-box">
+          <p>Bir konu ve oyun seçildiğinde sorular burada görünecek.</p>
+        </div>
+        <div class="actions">
+          <button id="next-btn" disabled>Sonraki Soru</button>
+          <button id="restart-btn">Baştan Başlat</button>
+        </div>
+      </section>
+
+      <section class="card" id="store-panel">
+        <h2>4) Uygulama İçi Mağaza</h2>
+        <div class="store-grid">
+          <button data-cost="20" data-item="+1 Can">+1 Can (20 jeton)</button>
+          <button data-cost="30" data-item="Ek Süre">Ek Süre (30 jeton)</button>
+          <button data-cost="40" data-item="İpucu Paketi">İpucu Paketi (40 jeton)</button>
+        </div>
+        <p id="store-msg">Seçtiğin öğe burada görüntülenir.</p>
+      </section>
+
+      <section class="card" id="assistant-panel">
+        <h2>5) Zeka Matematik Öğretmeni</h2>
+        <p>Takıldığında destek al, sorunun fotoğrafını yükleyerek açıklama iste.</p>
+        <textarea id="question-input" rows="3" placeholder="Sorunu yaz..."></textarea>
+        <input type="file" id="photo-input" accept="image/*" />
+        <button id="ask-ai">Öğretmene Sor</button>
+        <p id="assistant-output">Henüz soru gönderilmedi.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
